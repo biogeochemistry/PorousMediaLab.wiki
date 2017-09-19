@@ -1,4 +1,4 @@
-Create a change log run:
+Create a change log run and change a version in setup.py:
 
 ```
 gitchangelog
