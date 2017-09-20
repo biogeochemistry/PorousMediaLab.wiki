@@ -23,7 +23,7 @@ For the examples, have a look at ["examples" folder](https://github.com/biogeoch
 - in terminal run command ```jupyter notebook```;
 - you will see the folders of PorousMediaLab project, you can create your model based on examples in "examples" folder;
 
-# First run
+# Provided examples
 
 In "examples" folder you will see the models of following 1D and batch systems:
 
