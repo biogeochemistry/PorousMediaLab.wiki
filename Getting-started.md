@@ -4,14 +4,14 @@ PorousMediaLab is the toolbox for batch and 1D reactive transport modeling in po
 
 # How to use
 
-For the examples, have a look of simulation of [freeze/thawing cycles](https://github.com/biogeochemistry/PorousMediaLab/blob/master/examples/FT_presentation_simple_3.ipynb) in saturated soil or many other examples in "examples" folder.
+For the examples, have a look at ["examples" folder](https://github.com/biogeochemistry/PorousMediaLab/tree/master/examples).
 
 # Installation using pip
 
 - Install python version 3.5 or higher ([click](https://www.python.org/downloads/));
 - install Anaconda [(click)](https://www.anaconda.com/download/);
 - to install the toolbox run ```pip install porousmedialab```
-- in terminal run command ```jupyter notebook``` and create your model based on [these examples](https://github.com/biogeochemistry/PorousMediaLab/tree/master/examples).
+- in terminal run command ```jupyter notebook``` and create your model based on [the tutorial examples](https://github.com/biogeochemistry/PorousMediaLab/tree/master/examples).
 
 
 # Manual installation
